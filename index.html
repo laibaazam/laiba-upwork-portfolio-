@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laiba Azam - Social Media Growth Specialist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --cream: #faf9f6;
+            --ink: #1a1614;
+            --ink-light: #4a4845;
+            --ink-lighter: #8a8784;
+            --gold: #c9a961;
+            --gold-dark: #a08545;
+            --border: #e8e6e3;
+            --accent: #2d2a27;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: var(--cream);
+            color: var(--ink);
+            line-height: 1.7;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 48px;
+        }
+
+        /* Navigation */
+        nav {
+            padding: 32px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-weight: 300;
+            font-style: italic;
+            letter-spacing: 0.02em;
+            color: var(--ink);
+        }
+
+        .nav-link {
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: var(--ink-light);
+            text-decoration: none;
+            padding: 8px 20px;
+            border: 1px solid var(--border);
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            background: var(--ink);
+            color: var(--cream);
+            border-color: var(--ink);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 120px 0 180px;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 940px;
+            margin: 0 auto;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--gold-dark);
+            margin-bottom: 32px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .eyebrow::before {
+            content: '';
+            width: 32px;
+            height: 1px;
+            background: var(--gold);
+        }
+
+        h1 {
+            font-family: 'Fraunces', serif;
+            font-size: clamp(42px, 6vw, 84px);
+            font-weight: 300;
+            line-height: 1.15;
+            margin-bottom: 40px;
+            color: var(--ink);
+            letter-spacing: -0.02em;
+        }
+
+        .accent-text {
+            font-style: italic;
+            font-weight: 400;
+            color: var(--gold-dark);
+        }
+
+        .hero-description {
+            font-size: clamp(18px, 2vw, 22px);
+            color: var(--ink-light);
+            margin-bottom: 60px;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        .stat-bar {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1px;
+            background: var(--border);
+            border: 1px solid var(--border);
+            margin-top: 100px;
+        }
+
+        .stat-item {
+            background: var(--cream);
+            padding: 48px 32px;
+            text-align: center;
+            position: relative;
+            transition: all 0.4s ease;
+        }
+
+        .stat-item:hover {
+            background: var(--ink);
+        }
+
+        .stat-item:hover .stat-value {
+            color: var(--cream);
+        }
+
+        .stat-item:hover .stat-description {
+            color: var(--gold);
+        }
+
+        .stat-value {
+            font-family: 'Fraunces', serif;
+            font-size: clamp(36px, 4vw, 56px);
+            font-weight: 300;
+            color: var(--ink);
+            display: block;
+            margin-bottom: 12px;
+            letter-spacing: -0.02em;
+            transition: all 0.4s ease;
+        }
+
+        .stat-description {
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--ink-lighter);
+            transition: all 0.4s ease;
+        }
+
+        /* Proof Section */
+        .proof-section {
+            padding: 140px 0;
+            background: white;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-intro {
+            max-width: 740px;
+            margin: 0 auto 120px;
+            text-align: center;
+        }
+
+        .section-label {
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--gold-dark);
+            margin-bottom: 24px;
+        }
+
+        .section-title {
+            font-family: 'Fraunces', serif;
+            font-size: clamp(36px, 5vw, 62px);
+            font-weight: 300;
+            line-height: 1.2;
+            margin-bottom: 24px;
+            color: var(--ink);
+            letter-spacing: -0.02em;
+        }
+
+        .section-subtitle {
+            font-size: 17px;
+            color: var(--ink-light);
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        .case-study {
+            margin-bottom: 140px;
+        }
+
+        .case-study:last-child {
+            margin-bottom: 0;
+        }
+
+        .case-header {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            margin-bottom: 80px;
+            align-items: start;
+        }
+
+        .case-info h3 {
+            font-family: 'Fraunces', serif;
+            font-size: clamp(28px, 3vw, 42px);
+            font-weight: 300;
+            line-height: 1.3;
+            margin-bottom: 20px;
+            color: var(--ink);
+        }
+
+        .case-meta {
+            display: flex;
+            gap: 32px;
+            margin-bottom: 24px;
+        }
+
+        .meta-item {
+            font-size: 13px;
+            color: var(--ink-lighter);
+        }
+
+        .meta-label {
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 4px;
+            color: var(--gold-dark);
+        }
+
+        .case-description {
+            font-size: 16px;
+            color: var(--ink-light);
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        .case-metrics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1px;
+            background: var(--border);
+            border: 1px solid var(--border);
+        }
+
+        .metric-box {
+            background: var(--cream);
+            padding: 40px 32px;
+            text-align: center;
+        }
+
+        .metric-number {
+            font-family: 'Fraunces', serif;
+            font-size: clamp(32px, 3.5vw, 48px);
+            font-weight: 300;
+            color: var(--ink);
+            display: block;
+            margin-bottom: 8px;
+            letter-spacing: -0.01em;
+        }
+
+        .metric-growth {
+            display: inline-block;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--gold-dark);
+            margin-left: 8px;
+        }
+
+        .metric-label {
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--ink-lighter);
+        }
+
+        .visual-proof {
+            margin-top: 60px;
+        }
+
+        .proof-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+        }
+
+        .proof-image {
+            border: 1px solid var(--border);
+            overflow: hidden;
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+
+        .proof-image:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 24px 48px rgba(26, 22, 20, 0.08);
+        }
+
+        .proof-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Top Posts Grid */
+        .posts-showcase {
+            margin-top: 60px;
+        }
+
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 32px;
+        }
+
+        .post-highlight {
+            border: 1px solid var(--border);
+            padding: 32px 28px;
+            transition: all 0.3s ease;
+            background: var(--cream);
+        }
+
+        .post-highlight:hover {
+            background: white;
+            box-shadow: 0 12px 32px rgba(26, 22, 20, 0.06);
+        }
+
+        .post-metric {
+            font-family: 'Fraunces', serif;
+            font-size: 36px;
+            font-weight: 300;
+            color: var(--ink);
+            margin-bottom: 12px;
+        }
+
+        .post-name {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--ink);
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+
+        .post-engagement {
+            font-size: 12px;
+            color: var(--ink-lighter);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 160px 0;
+            background: var(--ink);
+            color: var(--cream);
+        }
+
+        .cta-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .cta-title {
+            font-family: 'Fraunces', serif;
+            font-size: clamp(36px, 5vw, 58px);
+            font-weight: 300;
+            line-height: 1.25;
+            margin-bottom: 28px;
+            letter-spacing: -0.02em;
+        }
+
+        .cta-subtitle {
+            font-size: 18px;
+            color: rgba(250, 249, 246, 0.7);
+            margin-bottom: 48px;
+            font-weight: 300;
+            line-height: 1.7;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 20px 56px;
+            background: transparent;
+            color: var(--cream);
+            text-decoration: none;
+            border: 1px solid var(--cream);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            transition: all 0.4s ease;
+        }
+
+        .cta-button:hover {
+            background: var(--cream);
+            color: var(--ink);
+        }
+
+        /* Footer */
+        footer {
+            padding: 48px 0;
+            background: var(--cream);
+            border-top: 1px solid var(--border);
+        }
+
+        footer .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-text {
+            font-size: 13px;
+            color: var(--ink-lighter);
+            font-weight: 300;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 32px;
+        }
+
+        .footer-link {
+            font-size: 13px;
+            color: var(--ink-light);
+            text-decoration: none;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        .footer-link:hover {
+            color: var(--gold-dark);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .container {
+                padding: 0 32px;
+            }
+
+            .case-header {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .stat-bar {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .case-metrics {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 24px;
+            }
+
+            .hero {
+                padding: 80px 0 120px;
+            }
+
+            nav {
+                padding: 24px 0;
+            }
+
+            .stat-bar {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-item {
+                padding: 32px 24px;
+            }
+
+            .proof-section {
+                padding: 100px 0;
+            }
+
+            .section-intro {
+                margin-bottom: 80px;
+            }
+
+            .case-study {
+                margin-bottom: 100px;
+            }
+
+            .case-metrics {
+                gap: 0;
+            }
+
+            .metric-box {
+                padding: 28px 20px;
+            }
+
+            .proof-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .posts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-section {
+                padding: 100px 0;
+            }
+
+            footer .container {
+                flex-direction: column;
+                gap: 24px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">Laiba Azam</div>
+            <a href="https://www.upwork.com/freelancers/~01fd45aa204f7e7639" class="nav-link" target="_blank">Hire on Upwork</a>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="eyebrow">Available for Projects</div>
+                
+                <h1>
+                    I grew a page to <span class="accent-text">7 million reach</span> in 90 days—without spending a rupee on ads
+                </h1>
+                
+                <p class="hero-description">
+                    Pure organic strategy. No boosted posts. No paid promotion. Just content that actually works.
+                </p>
+
+                <div class="stat-bar">
+                    <div class="stat-item">
+                        <span class="stat-value">7M</span>
+                        <span class="stat-description">Organic Reach</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">14.4M</span>
+                        <span class="stat-description">Total Views</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">1.65M</span>
+                        <span class="stat-description">Single Post</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">99%</span>
+                        <span class="stat-description">Non-Followers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Proof Section -->
+    <section class="proof-section">
+        <div class="container">
+            <div class="section-intro">
+                <div class="section-label">Proof of Work</div>
+                <h2 class="section-title">The numbers don't lie</h2>
+                <p class="section-subtitle">Real analytics from Meta Business Suite and LinkedIn—unedited, unfiltered.</p>
+            </div>
+
+            <!-- Case Study 1: 90-Day Campaign -->
+            <div class="case-study">
+                <div class="case-header">
+                    <div class="case-info">
+                        <h3>Facebook Growth Campaign</h3>
+                        <div class="case-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Duration</span>
+                                90 Days
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Client</span>
+                                News & Lifestyle Media
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Budget</span>
+                                $0 Ad Spend
+                            </div>
+                        </div>
+                        <p class="case-description">
+                            Led content strategy, posting rhythm, and growth playbook for a Pakistan-based media page. Hook-first content, fast posting cadence, trend-driven storytelling. Compounding growth, not a one-time viral spike.
+                        </p>
+                    </div>
+                    <div class="case-metrics">
+                        <div class="metric-box">
+                            <span class="metric-number">7M <span class="metric-growth">↑140%</span></span>
+                            <span class="metric-label">Total Reach</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-number">656K</span>
+                            <span class="metric-label">3-Second Views</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-number">20.8K <span class="metric-growth">↑202%</span></span>
+                            <span class="metric-label">Interactions</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="visual-proof">
+                    <div class="proof-grid">
+                        <div class="proof-image">
+                            <img src="images/REACH_7M.png" alt="7 Million Reach Analytics Dashboard">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Study 2: Peak Month -->
+            <div class="case-study">
+                <div class="case-header">
+                    <div class="case-info">
+                        <h3>Peak Performance Month</h3>
+                        <div class="case-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Duration</span>
+                                28 Days
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Result</span>
+                                99% Non-Followers
+                            </div>
+                        </div>
+                        <p class="case-description">
+                            The algorithm rewarded consistency. 14.4 million views in 28 days, with 99% coming from people who didn't follow the page. This is what happens when content is built for discovery, not just followers.
+                        </p>
+                    </div>
+                    <div class="case-metrics">
+                        <div class="metric-box">
+                            <span class="metric-number">14.4M</span>
+                            <span class="metric-label">Total Views</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-number">4.6M <span class="metric-growth">↑127%</span></span>
+                            <span class="metric-label">Reach</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-number">99%</span>
+                            <span class="metric-label">Non-Followers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="visual-proof">
+                    <div class="proof-grid">
+                        <div class="proof-image">
+                            <img src="images/reach.png" alt="14.4 Million Views Performance Data">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Study 3: Top Posts -->
+            <div class="case-study">
+                <div class="case-header">
+                    <div class="case-info">
+                        <h3>Top Performing Posts</h3>
+                        <div class="case-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Format</span>
+                                Organic Posts Only
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Strategy</span>
+                                Hook-First Content
+                            </div>
+                        </div>
+                        <p class="case-description">
+                            Six posts that broke through the noise. Each one hit hundreds of thousands—some over a million. The pattern: strong hooks, cultural relevance, and perfect timing.
+                        </p>
+                    </div>
+                    <div class="posts-showcase">
+                        <div class="posts-grid">
+                            <div class="post-highlight">
+                                <div class="post-metric">1.65M</div>
+                                <div class="post-name">Murree Tourist Bus</div>
+                                <div class="post-engagement">19.1K engagement</div>
+                            </div>
+                            <div class="post-highlight">
+                                <div class="post-metric">1.19M</div>
+                                <div class="post-name">Drama Content</div>
+                                <div class="post-engagement">16.1K engagement</div>
+                            </div>
+                            <div class="post-highlight">
+                                <div class="post-metric">662K</div>
+                                <div class="post-name">Doha Airport</div>
+                                <div class="post-engagement">2.9K engagement</div>
+                            </div>
+                            <div class="post-highlight">
+                                <div class="post-metric">558K</div>
+                                <div class="post-name">Emirates Airlines</div>
+                                <div class="post-engagement">6.5K engagement</div>
+                            </div>
+                            <div class="post-highlight">
+                                <div class="post-metric">491K</div>
+                                <div class="post-name">Karachi Airport News</div>
+                                <div class="post-engagement">5.5K engagement</div>
+                            </div>
+                            <div class="post-highlight">
+                                <div class="post-metric">363K</div>
+                                <div class="post-name">Folk Singer Feature</div>
+                                <div class="post-engagement">3.9K engagement</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="visual-proof">
+                    <div class="proof-grid">
+                        <div class="proof-image">
+                            <img src="images/REACH_MURREE.png" alt="Murree post analytics">
+                        </div>
+                        <div class="proof-image">
+                            <img src="images/reach_drama_.png" alt="Drama content analytics">
+                        </div>
+                        <div class="proof-image">
+                            <img src="images/reach_dubai_.png" alt="Emirates post analytics">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Study 4: LinkedIn -->
+            <div class="case-study">
+                <div class="case-header">
+                    <div class="case-info">
+                        <h3>My Own LinkedIn Growth</h3>
+                        <div class="case-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Duration</span>
+                                30 Days
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Platform</span>
+                                LinkedIn
+                            </div>
+                        </div>
+                        <p class="case-description">
+                            I don't just do this for clients—I practice what I preach. My personal LinkedIn follows the same playbook: consistent content, clear positioning, authentic voice. The results speak for themselves.
+                        </p>
+                    </div>
+                    <div class="case-metrics">
+                        <div class="metric-box">
+                            <span class="metric-number">1.36M <span class="metric-growth">↑82%</span></span>
+                            <span class="metric-label">Impressions</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-number">15.4K</span>
+                            <span class="metric-label">Reactions</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-number">442</span>
+                            <span class="metric-label">Comments</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="visual-proof">
+                    <div class="proof-grid">
+                        <div class="proof-image">
+                            <img src="images/linkedin_.png" alt="LinkedIn analytics dashboard">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-wrapper">
+                <h2 class="cta-title">Ready to grow your page?</h2>
+                <p class="cta-subtitle">
+                    If you want organic reach that actually converts—not vanity metrics that look good in screenshots—let's talk.
+                </p>
+                <a href="https://www.upwork.com/freelancers/~01fd45aa204f7e7639" class="cta-button" target="_blank">
+                    View Upwork Profile
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="footer-text">© 2026 Laiba Azam · Social Media Growth Specialist</p>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/laibaazam101/" class="footer-link" target="_blank">LinkedIn</a>
+                <a href="mailto:laiiba.azam@gmail.com" class="footer-link">Email</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
